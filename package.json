@@ -2,6 +2,9 @@
   "name": "nexora-tech-store",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+  "node": "22.x"
+},
   "description": "Tienda virtual académica NEXORA TECH con Node.js, Express y SQLite",
   "main": "server.js",
   "scripts": {
