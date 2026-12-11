@@ -1,0 +1,16 @@
+{
+  "name": "nexora-tech-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tienda virtual académica NEXORA TECH con Node.js, Express y SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:init": "node scripts/init-db.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2"
+  }
+}
